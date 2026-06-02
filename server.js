@@ -1,6 +1,7 @@
 // 1. Import Dependencies
 const express = require('express');
 const mongoose = require('mongoose');
+const cors = require('cors');
 require('dotenv').config();
 
 // 2. Import the Database Model
@@ -8,6 +9,7 @@ const Coffee = require('./models/Coffee');
 
 // 3. Initialize Express
 const app = express();
+app.use(cors());
 
 // Middleware: Allows Express to read JSON data sent from Postman
 app.use(express.json());
